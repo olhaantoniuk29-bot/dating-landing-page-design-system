@@ -1,0 +1,36 @@
+# Design System
+
+## Colors
+- Primary: #7B61FF
+- Secondary: #FF4D9D
+- Background: #0F0F14
+- Surface: #1A1A22
+- Text Primary: #FFFFFF
+- Text Secondary: #A0A0B0
+- Border: #2A2A35
+
+## Typography
+- Font: Inter
+- H1: 48px / 600
+- H2: 32px / 600
+- Body: 16px / 400
+- Caption: 14px / 400
+
+## Spacing
+- Base: 8px
+- Scale: 8 / 16 / 24 / 32 / 48
+
+## Buttons
+- Radius: 999px
+- Primary: Filled
+- Secondary: Outline
+
+## Cards
+- Radius: 20px
+- Shadow: Soft
+- Blur: 20px
+
+## Style
+- Dark UI
+- Glassmorphism
+- Soft gradients
